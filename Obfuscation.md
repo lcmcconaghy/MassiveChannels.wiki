@@ -1,0 +1,3 @@
+By setting a channel's inner and outer radii, it becomes set up to handle obfuscation. Text obfuscation allows messages to become more unreadable the further apart they are.
+
+For example, if Player A wants to send a message to Player B, and both are within the inner radius of a channel, then both will read the message clearly. However, if Player B is outside the inner radius, then the message will appear broken. If Play B is outside both the inner and outer radii, Player B will not see any part of the message.
