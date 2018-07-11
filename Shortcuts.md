@@ -1,0 +1,3 @@
+Shortcuts, or quick-switch, is a feature that allows players to quickly switch between channels. 
+
+For example, say Player A wants to switch to a local channel called `Local`. By default, it is most likely that the channel will contain the shortcut `l`. To see all available shortcuts for a channel, do `/ch info <channelName>`. The player would then type: `l: (message)`. This will transfer the player over to the local channel and send the optional message in the newly focused channel.
