@@ -24,18 +24,18 @@ This page is the hub page for information related to MassiveChannels
 **/ch remove <channelName>:** Delete a channel
 
 
-**/ch shortcut add <channelName> <shortcut>:** Set a quick switch shortcut (more on shortcuts)
+**/ch shortcut add <channelName> <shortcut>:** Set a quick switch shortcut [(more on shortcuts)](https://github.com/lcmcconaghy/MassiveChannels/wiki/Shortcuts)
 
-**/ch shortcut remove <channelName> <shortcut>:** Remove a quick switch shortcut (more on shortcuts)
+**/ch shortcut remove <channelName> <shortcut>:** Remove a quick switch shortcut [(more on shortcuts)](https://github.com/lcmcconaghy/MassiveChannels/wiki/Shortcuts)
 
 
 **/ch configure colour <channelName> <colour>:** Change channel's assigned colour
 
 **/ch configure distance <channelName> <innerRadius> <outerRadius>:** Change radii of a channel
 
-**/ch configure obf <channelName> <obfuscationStatus>** (more on obfuscation)
+**/ch configure obf <channelName> <obfuscationStatus>** [(more on obfuscation)](https://github.com/lcmcconaghy/MassiveChannels/wiki/Obfuscation)
 
-**/ch configure perm <channelName> <permissionTitle>** (more on chat permissions)
+**/ch configure perm <channelName> <permissionTitle>** [(more on permissions)](https://github.com/lcmcconaghy/MassiveChannels/wiki/Permissions)
 
 
 **/mute <playerName> [minutes]:** Mute player, with time in minutes [optional, default 5]
